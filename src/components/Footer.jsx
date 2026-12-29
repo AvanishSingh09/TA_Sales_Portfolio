@@ -5,28 +5,13 @@ export default function Footer() {
     <footer className="footer">
       <div className="container">
         <div className="footer-inner">
-          <a href="#top" className="brand-logo" aria-label="Talent Axis Solution">
-            <span className="brand-mark" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 28 28" fill="none">
-                <circle cx="14" cy="14" r="11" stroke="#49b3d1" strokeWidth="1.6" strokeDasharray="5 2" />
-                <text
-                  x="14"
-                  y="18"
-                  textAnchor="middle"
-                  fill="#ffffff"
-                  fontSize="11"
-                  fontWeight="900"
-                  fontFamily="Inter, sans-serif"
-                >
-                  TA
-                </text>
-              </svg>
-            </span>
-            <span className="brand-text">
-              <span className="brand-name" style={{ color: '#ffffff' }}>
-                TALENTAXIS
-              </span>
-              <span className="brand-sub">SOLUTIONS</span>
+          <a href="#top" className="brand-logo" aria-label="Talent Axis Solutions">
+            <span className="brand-logo-frame brand-logo-frame-dark">
+              <img
+                src="/images/talentaxis-logo.jpg"
+                alt="Talent Axis Solutions logo"
+                className="brand-logo-img brand-logo-img-footer"
+              />
             </span>
           </a>
 
