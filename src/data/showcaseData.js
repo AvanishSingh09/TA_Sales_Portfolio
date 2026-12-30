@@ -1,0 +1,211 @@
+export const featuredClients = [
+  {
+    id: 'talentaxis',
+    number: '01',
+    badge: 'Agency & Tech Platform',
+    serviceBadge: 'Technical & AI-Ready SEO Services',
+    name: 'Talent Axis Solution',
+    legalName: 'Talent Axis Solution Private Limited',
+    tagline: 'We Build Brands. Drive Growth. Powered by AI.',
+    website: 'https://thetalentaxis.com',
+    websiteLabel: 'thetalentaxis.com',
+    logo: '/images/talentaxis-logo.jpg',
+    image: '/images/talentaxis-hero-ss.jpg',
+    imageAlt: 'Talent Axis Solution official homepage screenshot',
+    accentColor: '#3087a1',
+    location: 'Sector 75, Noida, UP, India',
+    summary:
+      'Founded in 2026 by Aditya and team to bridge digital marketing and software engineering — combining AI-powered growth marketing, enterprise BFSI engineering, Salesforce consulting, and 4 live SaaS products under one roof.',
+    stats: [
+      { value: '40+', label: 'Global Clients' },
+      { value: '23+', label: 'Live Systems' },
+      { value: '4 Live', label: 'Flagship Products' },
+      { value: '98%', label: 'Repeat & Referral' },
+    ],
+    previewBullets: [
+      '4 Live Products: SaarthiAxis, Acadrix, Postify & CareSaathi',
+      'Core Verticals: BFSI Tech, AI Marketing, Salesforce & Full-Stack Dev',
+      '9 Connected Hubs across India, Middle East & Europe · 24/7 Tech Ops',
+    ],
+    mission:
+      'To bridge the gap between complex software systems and real business growth — building AI-driven marketing engines and career-tech products that deliver measurable results.',
+    vision:
+      'To become the go-to partner where marketing, engineering, and AI operate as one system — powering both enterprise growth and student career success through SaarthiAxis.',
+    products: [
+      {
+        title: 'SaarthiAxis',
+        tag: 'EdTech & Career Intelligence',
+        desc: '5-stage career acceleration platform with 16-factor psychometric testing, 1-on-1 counseling, AI/coding skills, 550+ career pathways, and parent visibility portal.',
+      },
+      {
+        title: 'Acadrix',
+        tag: 'School Management & Cloud ERP',
+        desc: 'Paperless school ERP & encrypted student data vault handling biometric attendance, digital gradebooks, report cards, cashless fee ledgers, and parent app.',
+      },
+      {
+        title: 'Postify',
+        tag: 'Logistics & Supply Chain Cloud',
+        desc: 'Smart dispatch cloud with AI multi-carrier routing, sub-second tracking across 30,000+ pincodes, automated AWB generation, POS, and COD reconciliation.',
+      },
+      {
+        title: 'CareSaathi',
+        tag: 'HealthTech & Elder Care',
+        desc: 'Unified elder care portal offering 24/7 specialized companionship, verified caregivers, wellness updates, and a family care dashboard.',
+      },
+    ],
+    offeringsTitle: 'Core Service Categories',
+    offerings: [
+      {
+        title: 'BFSI Technology & Workforce',
+        desc: 'Dedicated engineering pods, Business Rules & Decisioning (BRE / Drools / FICO Blaze), LOS/LMS journeys, and PCI-DSS microservices.',
+      },
+      {
+        title: 'Digital & Performance Marketing with AI',
+        desc: 'Technical & AI-Ready SEO (Core Web Vitals, llms.txt, schema), Google Ads, Meta Ads, social media, content, automation, and ORM.',
+      },
+      {
+        title: 'Salesforce Consulting',
+        desc: 'Sales, Service & Marketing Cloud implementation, Apex & LWC customization, and REST/SOAP API ERP integrations.',
+      },
+      {
+        title: 'Software Engineering & App Dev',
+        desc: 'Enterprise Java 21 / Spring Boot backends, custom Next.js, React & Node.js web platforms, and REST/GraphQL microservices.',
+      },
+    ],
+    highlightsTitle: 'Notable Clients & Hubs',
+    chips: [
+      'VisitExpo Technologies',
+      'ShiftGo Logistics',
+      'Advocate Rekha Singh',
+      'Dhansetu Research',
+      'SHIVORA DESIGN',
+      'SM Kanha LLP',
+      'Comfort Ref Engineering',
+      'Musffah Star (UAE)',
+      'Computer Bazaar',
+      'Mahira Tour & Travels',
+      'Finest Capital Research',
+      'Ghadge Travels',
+    ],
+    extraNote:
+      'Operating across 9 connected hubs: Mumbai, Delhi NCR, Delhi, Indore, Noida, New Delhi, Abu Dhabi, Srinagar, and Pune — with 99.9% SLA uptime and 15+ dedicated tech experts.',
+    contact: {
+      phone: '+91 72501 54673',
+      whatsapp: '918448229262',
+      email: 'info@thetalentaxis.com',
+      hours: 'Mon – Sat: 9:00 AM – 7:00 PM IST',
+      addresses: [
+        { label: 'Head Office', text: 'F-908, Aims Golf Avenue 1, Sector 75, Noida, Uttar Pradesh, India' },
+      ],
+      extraPhones: [],
+    },
+  },
+  {
+    id: 'shiftgo',
+    number: '02',
+    badge: 'Client Spotlight · Logistics',
+    serviceBadge: 'Google Ads & Digital Showcase',
+    name: 'Shift Go Logistics',
+    legalName: 'Shift Go Logistics Packers & Movers',
+    tagline: 'Best Packers and Movers in Roorkee & Uttarakhand.',
+    website: 'https://shiftgologistics.com',
+    websiteLabel: 'shiftgologistics.com',
+    logo: '/images/shiftgo-logo.png',
+    image: '/images/shiftgo-hero-ss.png',
+    imageAlt: 'Shift Go Logistics official website homepage screenshot',
+    accentColor: '#f97316',
+    location: 'Roorkee, Uttarakhand & Noida (Delhi NCR)',
+    summary:
+      'Headquartered in Roorkee with a Delhi NCR branch in Noida, Shift Go Logistics delivers safe residential, corporate, vehicle, warehousing, air freight, and heavy machinery relocation across all 13 Uttarakhand districts and pan-India. (Website developed by TalentAxis Solution Pvt Ltd.)',
+    stats: [
+      { value: '10,000+', label: 'Moves Completed' },
+      { value: '7,500+', label: 'Homes Shifted' },
+      { value: '150+', label: 'Team Experts' },
+      { value: '99%', label: 'Satisfaction Rate' },
+    ],
+    previewBullets: [
+      'Household, Office, Car/Bike, Warehousing, Air Freight & Heavy Machinery',
+      'All 13 Uttarakhand districts, Delhi NCR, Western UP & pan-India hubs',
+      '24/7 Helpline · GPS-tracked closed containers · GST invoices & insurance',
+    ],
+    mission:
+      'At Shift Go Logistics, we keep your life moving safely — safe, fast, and reliable relocation solutions you can trust every single day.',
+    vision:
+      'Transparent itemized written quotes with zero hidden charges, multi-layer protective packaging, verified professional crews, and optional transit insurance (promoted up to ₹1,00,000 free shipping insurance under Offer 2027).',
+    process: [
+      { step: '01', title: 'Book Your Order', desc: 'Call, WhatsApp, or submit the quote form for a free doorstep survey and upfront estimate.' },
+      { step: '02', title: 'Pack Your Things', desc: 'Trained crews arrive with bubble wrap, corrugated sheets, stretch film, and heavy-duty cartons.' },
+      { step: '03', title: 'Move Your Things', desc: 'Goods are loaded into GPS-tracked closed container trucks with safety locks and valid paperwork.' },
+      { step: '04', title: 'Deliver & Unpack', desc: 'Team unloads, unboxes, re-assembles furniture, and places belongings as requested.' },
+    ],
+    offeringsTitle: 'Relocation & Logistics Services',
+    offerings: [
+      {
+        title: 'Household Shifting',
+        desc: 'End-to-end packing, furniture dismantling & reassembly, fragile-item care, loading, unloading, and same-day 1–3 BHK local moves.',
+      },
+      {
+        title: 'Corporate & Office Relocation',
+        desc: 'Commercial shifting with IT/server safe packaging, room-by-room labeling, asset tagging, and weekend/night move slots.',
+      },
+      {
+        title: 'Car & Vehicle Transport',
+        desc: 'Hydraulic enclosed car carriers and two-wheeler transport with wheel-locking clamps, inspection reports, and GPS tracking.',
+      },
+      {
+        title: 'Warehousing & Storage',
+        desc: 'Short- and long-term fire-safe, weather-proof storage with periodic pest control and hygiene maintenance.',
+      },
+      {
+        title: 'Air Freight & Courier',
+        desc: 'Priority same-day / next-day air courier, express packaging, doorstep pickup, airport transfer, and international consignments.',
+      },
+      {
+        title: 'Heavy Machinery Transport',
+        desc: 'Industrial plant relocation using hydraulic cranes, trailers, certified rigging crews, decommissioning, and route surveys.',
+      },
+    ],
+    highlightsTitle: 'Cities & Corridors Served',
+    chips: [
+      'Roorkee',
+      'Haridwar (incl. SIDCUL)',
+      'Dehradun',
+      'Rishikesh',
+      'Haldwani',
+      'Rudraprayag',
+      'All 13 UK Districts',
+      'Delhi',
+      'Noida',
+      'Greater Noida',
+      'Ghaziabad',
+      'Gurugram',
+      'Saharanpur',
+      'Muzaffarnagar',
+      'Bijnor',
+      'Mumbai',
+      'Bangalore',
+      'Chennai',
+      'Kolkata',
+      'Hyderabad',
+    ],
+    extraNote:
+      'Fleet & payment options: covered/closed container trucks, inventory list before loading, GST invoice, optional transit insurance, and payments via Cash, Credit Card, UPI, or Net Banking. Website built by TalentAxis Solution Pvt Ltd.',
+    contact: {
+      phone: '+91 9528697733',
+      whatsapp: '919528697733',
+      email: 'shiftgologistics@gmail.com',
+      hours: '24 Hours / 7 Days a Week Helpline',
+      addresses: [
+        { label: 'Main Head Office (Roorkee)', text: 'Lambardar Garden, Sala Road, Roorkee, Uttarakhand – 247667' },
+        { label: 'Noida Franchise Branch (Delhi NCR)', text: 'Aims Golf Avenue 1, Sector 75, Noida, Uttar Pradesh – 201301' },
+      ],
+      extraPhones: [
+        { city: 'Roorkee', number: '+91 9528697733' },
+        { city: 'Haridwar', number: '+91 7817837722' },
+        { city: 'Rishikesh', number: '+91 9762687711' },
+        { city: 'Dehradun', number: '+91 9762697744' },
+        { city: 'Delhi NCR', number: '+91 72501 54673' },
+      ],
+    },
+  },
+];
